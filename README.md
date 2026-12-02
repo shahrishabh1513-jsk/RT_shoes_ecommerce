@@ -84,7 +84,7 @@
 <td align="center" width="50%">
 <b>👞 Men</b><br/><br/>
 <a href="https://shahrishabh1513-jsk.github.io/RT_shoes_ecommerce/men.html" target="_blank">
-<img src="https://github.com/user-attachments/assets/17e75631-2f10-4a87-b483-beade19c08a5" width="100%" alt="Men's footwear page"/>
+<img src="https://github.com/user-attachments/assets/fecd24e0-5e01-4c35-91c8-4e44dda67eed" width="100%" alt="Men's footwear page"/>
 </a>
 </td>
 <td align="center" width="50%">
