@@ -71,7 +71,7 @@
 <tr>
 <td align="center">
 <a href="https://shahrishabh1513-jsk.github.io/RT_shoes_ecommerce/" target="_blank">
-<img src="https://github.com/user-attachments/assets/bf1f8db8-db54-4c23-b597-37dd8f28165c" width="100%" alt="RT SHOES home page"/>
+<img src="https://github.com/user-attachments/assets/76bc8219-cd3b-4c59-9c3b-dd341ac583b5" width="100%" alt="RT SHOES home page"/>
 </a>
 </td>
 </tr>
