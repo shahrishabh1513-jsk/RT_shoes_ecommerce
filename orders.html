@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RT Shoes</title><a href="index.html#orders">Open RT Shoes</a>
+<script>
+const params = new URLSearchParams(location.search);
+if(params.has('g')) params.set('gender',params.get('g'));
+location.replace("index.html#orders"+(params.size?"?"+params:""));
+</script></html>
